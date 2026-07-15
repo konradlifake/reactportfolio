@@ -1,5 +1,7 @@
+import { useState } from "react";
 
 function Projects() {
+    const [count, setCount] = useState(0);
 const projects = [ { title:"E-Commerce", description: "Online Shopping Website", image:"https://picsum.photos/200/300?random=15" },
                     { title: "Portfolio", description: "Personal Website", image: "https://picsum.photos/200/300?random=16" },
                      { title: "Calculator", description: "React Calculator", image:"https://picsum.photos/200/300?random=17" } ]; 
