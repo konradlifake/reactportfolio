@@ -14,10 +14,18 @@ const projects = [ { title:"E-Commerce", description: "Online Shopping Website",
                     <h2>{project.title}</h2>
                     <p>{project.description}</p> <br />
                     <img src={project.image} alt={project.title} /> <br />
-                    <button style={{fontSize:"30px", backgroundColor:"white", color:"black", borderRadius:"20px"}}>Button</button>
+                    
+
                 </div>
             ))}
+            
             </div>
+            <h3>Likes: {count}</h3>
+                    <button
+        onClick={() => setCount(count + 1)}
+      >
+        Increase
+      </button>
         </section>
     );
 }
