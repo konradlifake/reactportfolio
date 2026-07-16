@@ -4,7 +4,7 @@ function Contact() {
     const [name, setName] = useState(""); 
     const [email, setEmail] = useState(""); 
     const [message, setMessage] = useState(""); 
-       const [isVisible, setIsVisible] = useState(true);
+       const [isVisible, setIsVisible] = useState(false);
     function handleSubmit(event) {
     event.preventDefault();
     alert("Form Submitted!");
@@ -16,7 +16,7 @@ function Contact() {
                 onClick={() => setIsVisible(!isVisible)}
                 style={{ marginBottom: "10px" }}
             >
-                {isVisible ? "Ukryj Contact" : "Pokaż Contact"}
+                {isVisible ? "Hide Contact" : "Show Contact"}
             </button>
              {isVisible && (
             <>

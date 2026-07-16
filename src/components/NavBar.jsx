@@ -8,11 +8,11 @@ function NavBar() {
                <h2 style={{color:"black",marginLeft:"5px"}}>My Portfolio</h2>
              </div>
              <div style={{display:"flex", alignItems:"center"}}>
-               <p style={{margin:"5px", color:"black" }}>Home</p>
-               <p style={{margin:"5px", color:"black" }}>About</p>
-               <p style={{margin:"5px", color:"black" }}>Skills</p>
-               <p style={{margin:"5px", color:"black" }}>Projects</p>
-               <p style={{margin:"5px", color:"black" }}>Contact</p>
+               <a style={{margin:"5px", color:"black"}} href="#">Home</a>
+               <a style={{margin:"5px", color:"black"}} href="#">About</a>
+               <a style={{margin:"5px", color:"black"}} href="#">Skills</a>
+               <a style={{margin:"5px", color:"black"}} href="#">Projects</a>
+               <a style={{margin:"5px", color:"black"}} href="#">Contact</a>
              </div>
         </nav>
     ); 
